@@ -13,3 +13,7 @@ The recipe is a 100g beginner blend: 20g of note oils/absolutes plus 80g perfume
 ```sh
 node main.ts
 ```
+
+[![make.fun competition](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b.svg)](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b.svg)
+[![make.fun rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/jehan771/kitchen-perfumery-la-vie/rank.svg)](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/jehan771/kitchen-perfumery-la-vie/rank.svg)
+[![make.fun reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/jehan771/kitchen-perfumery-la-vie/reward.svg)](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/jehan771/kitchen-perfumery-la-vie/reward.svg)
